@@ -1,4 +1,21 @@
 <p align="center">
+    <b>
+        This package is deprecated in favor of
+        <a href="https://github.com/yiisoft/yii2-symfonymailer">Symfony Mailer Extension</a>.
+    </b>
+</p>
+<p align="center">
+    See details in article 
+    <a href="https://symfony.com/blog/the-end-of-swiftmailer">The end of Swiftmailer</a>
+    by Fabien Potencier.
+</p>
+<p align="center">
+    ❌
+</p>
+
+---
+
+<p align="center">
     <a href="https://swiftmailer.symfony.com/" target="_blank" rel="external">
         <img src="https://swiftmailer.symfony.com/images/logo.png" height="68px" style="background-color:#2a4fb7">
     </a>
